@@ -1,4 +1,5 @@
-ChatGPT Input Interface Overview
+# ChatGPT Input Interface Overview
+Published:  2025-10-05
 
 The ChatGPT interface allows users to interact using text, voice dictation, or full voice mode.
 The image below highlights the three key input features: Text, Dictate, and Voice Mode.
